@@ -1,0 +1,7 @@
+{
+    "Auth": true,
+    "User": true,
+    "Course": true,
+    "Category": true,
+    "Episode": true
+}
